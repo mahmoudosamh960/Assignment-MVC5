@@ -76,7 +76,6 @@ namespace Assignment_MVC5.Controllers
         [ValidateAntiForgeryToken]
         public IActionResult ToggleStatus(int id)
         {
-            // Session 04: POST /Plan/ToggleStatus/3
             if (id <= 0)
             {
                 return NotFound();
