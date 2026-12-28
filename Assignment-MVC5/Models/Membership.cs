@@ -20,7 +20,6 @@ namespace Assignment_MVC5.Models
 
         public DateTime UpdatedAt { get; set; }
 
-        // Document.docx: Membership status is computed: "Active" if EndDate > Now, else "Expired"
         public string Status => EndDate > DateTime.Now ? "Active" : "Expired";
     }
 }
