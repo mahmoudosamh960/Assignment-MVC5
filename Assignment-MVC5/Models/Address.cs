@@ -9,3 +9,4 @@ namespace Assignment_MVC5.Models
         public string City { get; set; } = null!;
     }
 }
+
