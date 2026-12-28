@@ -6,3 +6,4 @@ namespace Assignment_MVC5.Models
         Female = 2
     }
 }
+
