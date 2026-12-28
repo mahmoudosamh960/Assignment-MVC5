@@ -57,7 +57,6 @@ namespace Assignment_MVC5.Repositories
 
         public bool HasSessions(int trainerId)
         {
-            // Session 04 delete page: any sessions on record (past or upcoming)
             return _dbContext.Sessions.Any(s => s.TrainerId == trainerId);
         }
     }

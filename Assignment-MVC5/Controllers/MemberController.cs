@@ -40,7 +40,6 @@ namespace Assignment_MVC5.Controllers
             var member = _memberService.GetMemberDetails(id);
             if (member is null)
             {
-                // Session 04: member is null → RedirectToAction Index with error message
                 TempData["ErrorMessage"] = "Member was not found.";
                 return RedirectToAction(nameof(Index));
             }

@@ -103,7 +103,6 @@ namespace Assignment_MVC5.Services
                 return "Member was not found.";
             }
 
-            // Session 04: Member with an active membership can't be removed
             if (member.Memberships.Any(m => m.EndDate > DateTime.Now))
             {
                 return "Cancel the membership first, or the delete will be refused.";

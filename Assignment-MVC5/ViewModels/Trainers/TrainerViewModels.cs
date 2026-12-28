@@ -65,3 +65,4 @@ namespace Assignment_MVC5.ViewModels.Trainers
         public string City { get; set; } = null!;
     }
 }
+

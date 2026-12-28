@@ -122,7 +122,6 @@ namespace Assignment_MVC5.Mappings
                 return null;
             }
 
-            // Session 04 slide: StartDate <= now ? "Active" : "Upcoming"
             return membership.StartDate <= DateTime.Now ? "Active" : "Upcoming";
         }
 

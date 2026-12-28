@@ -80,7 +80,6 @@ namespace Assignment_MVC5.Services
             var current = _membershipRepository.GetCurrentByMemberId(model.MemberId);
             if (current is not null)
             {
-                // Session 05: queue, don't overlap. New membership starts when the latest one ends.
                 start = current.EndDate;
             }
 

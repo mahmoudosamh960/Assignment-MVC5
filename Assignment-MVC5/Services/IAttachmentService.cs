@@ -9,3 +9,4 @@ namespace Assignment_MVC5.Services
         (Stream Stream, string ContentType)? GetFile(string? storedName, string folder);
     }
 }
+

@@ -9,3 +9,4 @@ namespace Assignment_MVC5.Repositories
         Membership? GetCurrentByMemberId(int memberId);
     }
 }
+

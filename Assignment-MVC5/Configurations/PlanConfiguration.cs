@@ -10,7 +10,6 @@ namespace Assignment_MVC5.Configurations
         {
             builder.ToTable("Plans", table =>
             {
-                // Document.docx: Plan Duration Days Must be From 1 To 365 Days
                 table.HasCheckConstraint("CK_Plan_DurationDays", "[DurationDays] BETWEEN 1 AND 365");
             });
 
@@ -36,3 +35,4 @@ namespace Assignment_MVC5.Configurations
         }
     }
 }
+

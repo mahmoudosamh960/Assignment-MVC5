@@ -10,9 +10,7 @@ namespace Assignment_MVC5.Configurations
         {
             builder.ToTable("Sessions", table =>
             {
-                // Document.docx: Session Capacity From 1 To 25
                 table.HasCheckConstraint("CK_Session_Capacity", "[Capacity] BETWEEN 1 AND 25");
-                // Document.docx: Session End Date must be after start date
                 table.HasCheckConstraint("CK_Session_EndDate", "[EndDate] > [StartDate]");
             });
 

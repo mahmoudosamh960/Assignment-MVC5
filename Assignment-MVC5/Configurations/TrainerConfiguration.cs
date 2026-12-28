@@ -47,7 +47,6 @@ namespace Assignment_MVC5.Configurations
 
             builder.Property(t => t.Gender).IsRequired();
 
-            // Document.docx: HireDate Default Value Insertion Date
             builder.Property(t => t.HireDate)
                    .HasDefaultValueSql("GETDATE()")
                    .ValueGeneratedOnAdd();
