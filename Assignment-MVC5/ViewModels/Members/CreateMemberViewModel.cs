@@ -31,3 +31,4 @@ namespace Assignment_MVC5.ViewModels.Members
         public IFormFile? PhotoFile { get; set; }
     }
 }
+
