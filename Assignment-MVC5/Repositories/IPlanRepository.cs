@@ -13,3 +13,4 @@ namespace Assignment_MVC5.Repositories
         bool HasActiveOrUpcomingMemberships(int planId);
     }
 }
+
