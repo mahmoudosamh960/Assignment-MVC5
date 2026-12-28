@@ -12,3 +12,4 @@ namespace Assignment_MVC5.Models
         Swimming = 8
     }
 }
+
