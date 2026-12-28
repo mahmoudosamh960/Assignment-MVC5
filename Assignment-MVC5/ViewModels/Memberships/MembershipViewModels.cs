@@ -14,7 +14,6 @@ namespace Assignment_MVC5.ViewModels.Memberships
         public string Status { get; set; } = null!;
     }
 
-    // Views/Membership/Create.cshtml uses CreateMemberShipViewModel
     public class CreateMemberShipViewModel
     {
         [Required(ErrorMessage = "Choose a member")]
