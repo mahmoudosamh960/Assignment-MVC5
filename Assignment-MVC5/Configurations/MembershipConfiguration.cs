@@ -13,7 +13,6 @@ namespace Assignment_MVC5.Configurations
             builder.HasKey(m => m.Id);
             builder.Property(m => m.Id).UseIdentityColumn(1, 1);
 
-            // Document.docx: Membership Start Date Default Value Insertion Date
             builder.Property(m => m.StartDate)
                    .HasDefaultValueSql("GETDATE()")
                    .ValueGeneratedOnAdd();
@@ -42,3 +41,4 @@ namespace Assignment_MVC5.Configurations
         }
     }
 }
+
