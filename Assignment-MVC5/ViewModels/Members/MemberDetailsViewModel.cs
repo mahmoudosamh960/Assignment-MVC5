@@ -5,7 +5,6 @@ namespace Assignment_MVC5.ViewModels.Members
         public string DateOfBirth { get; set; }
         public string Address { get; set; }
 
-        // Current Plan
         public string? PlanName { get; set; }
         public string? MembershipStatus { get; set; }
         public string? MembershipStartDate { get; set; }
