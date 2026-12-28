@@ -21,3 +21,4 @@ namespace Assignment_MVC5.Models
         public DateTime UpdatedAt { get; set; }
     }
 }
+
