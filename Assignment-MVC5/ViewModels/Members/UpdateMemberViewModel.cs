@@ -2,7 +2,6 @@ using System.ComponentModel.DataAnnotations;
 
 namespace Assignment_MVC5.ViewModels.Members
 {
-    // MemberEdit template fields: Name (hidden), Email, Phone, BuildingNumber, Street, City.
     public class UpdateMemberViewModel
     {
         public string Name { get; set; } = null!;
