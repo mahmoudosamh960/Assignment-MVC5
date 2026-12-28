@@ -9,3 +9,4 @@ namespace Assignment_MVC5.Repositories
         bool TrainerHasOverlap(int trainerId, DateTime start, DateTime end, int? excludeId = null);
     }
 }
+
